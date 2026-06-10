@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Comptoir Coiffure · Salon indépendant · Paris 3ᵉ</title>
+<meta name="description" content="Comptoir Coiffure, salon de coiffure indépendant au 26 rue Notre-Dame-de-Nazareth, Paris 3ᵉ. Coupes, colorations sans ammoniaque, balayages. Produits Davines. Du mardi au samedi, 11h–20h." />
+<meta name="theme-color" content="#F6F6F3" />
+<meta name="format-detection" content="telephone=no" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%236A4FA3'/%3E%3Ctext x='16' y='22' font-size='17' font-family='Georgia,serif' font-weight='700' fill='%23F6F6F3' text-anchor='middle'%3ECc%3C/text%3E%3C/svg%3E" />
+<meta property="og:type" content="business.business" />
+<meta property="og:title" content="Comptoir Coiffure · Salon indépendant · Paris 3ᵉ" />
+<meta property="og:description" content="Salon de coiffure indépendant rue Notre-Dame-de-Nazareth, Paris 3ᵉ. Coupes, colorations sans ammoniaque, balayages. Produits Davines." />
+<meta property="og:image" content="assets/hero.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="image" href="assets/hero.jpg" fetchpriority="high" />
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,500;0,700;0,800;1,500&family=Karla:wght@400;500;700&family=Yellowtail&display=swap" rel="stylesheet" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HairSalon","name":"Comptoir Coiffure","description":"Salon de coiffure indépendant à Paris 3ᵉ. Coupes, colorations sans ammoniaque, balayages, soins Davines.","image":"assets/hero.jpg","telephone":"+33142773107","priceRange":"€€","address":{"@type":"PostalAddress","streetAddress":"26 Rue Notre-Dame-de-Nazareth","addressLocality":"Paris","postalCode":"75003","addressCountry":"FR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Friday","Saturday"],"opens":"11:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"11:00","closes":"21:00"}]}</script>
+<style>
+:root{
+  --porcelaine:#F6F6F3; --porcelaine-2:#EFEFEA;
+  --encre:#1A1820; --encre-2:#26232E;
+  --violet:#6A4FA3; --violet-d:#543E85; --lilas:#CDBFEA;
+  --chrome:#AEB6BD; --gris:#5E5A66;
+  --line:rgba(26,24,32,.16); --line-i:rgba(246,246,243,.18);
+  --maxw:1380px; --gut:clamp(20px,5vw,44px);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ff-d:"Besley",Georgia,serif; --ff-s:"Yellowtail",cursive; --ff-b:"Karla",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--porcelaine);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:var(--ff-b);color:var(--encre);background:var(--porcelaine);
+  font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{margin:0;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+::selection{background:var(--violet);color:#fff}
+:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--gut)}
+
+/* fines règles horizontales chromées, motif d'atelier */
+.rules{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background:repeating-linear-gradient(180deg,transparent 0 119px,rgba(174,182,189,.12) 119px 120px)}
+
+/* preloader : enseigne peinte */
+#pre{position:fixed;inset:0;z-index:9999;background:var(--porcelaine);display:grid;place-items:center;
+  transition:opacity .6s var(--ease),visibility .6s var(--ease)}
+#pre.done{opacity:0;visibility:hidden;pointer-events:none}
+#pre .sign{text-align:center}
+#pre .sign .a{font-family:var(--ff-d);font-weight:800;font-size:clamp(2rem,7vw,4rem);letter-spacing:.01em;
+  display:block;clip-path:inset(0 100% 0 0);animation:wipe .9s var(--ease) .1s forwards}
+#pre .sign .b{font-family:var(--ff-s);font-size:clamp(1.8rem,6vw,3.4rem);color:var(--violet);display:block;margin-top:-.3em;
+  clip-path:inset(0 100% 0 0);animation:wipe .8s var(--ease) .7s forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:reduce){#pre .sign .a,#pre .sign .b{clip-path:none;animation:none}}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;
+  padding:20px var(--gut);transition:padding .35s var(--ease),background .35s var(--ease),box-shadow .35s var(--ease)}
+.nav.sc{padding:12px var(--gut);background:rgba(246,246,243,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .brand{font-family:var(--ff-d);font-weight:800;font-size:1.18rem;letter-spacing:.01em}
+.nav .brand .sc-w{font-family:var(--ff-s);font-weight:400;color:var(--violet);font-size:1.25em;margin-left:2px}
+.nav-links{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--violet);transition:width .3s var(--ease)}
+.nav-links a:hover::after{width:100%}
+.nav .tel{border:1.5px solid var(--encre);padding:10px 18px;font-size:.78rem;letter-spacing:.12em;font-weight:700;
+  transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.nav .tel:hover{background:var(--violet);border-color:var(--violet);color:#fff}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;width:42px;height:42px;align-items:flex-end;justify-content:center}
+.burger span{width:26px;height:2px;background:var(--encre);transition:.3s var(--ease)}
+.burger span:nth-child(2){width:17px}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mm{position:fixed;inset:0;z-index:190;background:var(--porcelaine);display:flex;flex-direction:column;justify-content:center;
+  padding:0 var(--gut);opacity:0;pointer-events:none;transform:translateY(-8px);transition:.4s var(--ease)}
+.mm.open{opacity:1;pointer-events:auto;transform:none}
+.mm a{font-family:var(--ff-d);font-weight:700;font-size:clamp(2rem,9vw,3.4rem);padding:12px 0;border-bottom:1px solid var(--line)}
+.mm a:hover{color:var(--violet)}
+@media(max-width:920px){.nav-links{display:none}.burger{display:flex}.nav .tel{display:none}}
+
+/* hero */
+.hero{position:relative;z-index:1;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;
+  gap:clamp(24px,4vw,60px);max-width:var(--maxw);margin:0 auto;padding:120px var(--gut) 60px}
+.hero-txt .lieu{font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:var(--gris);margin:0 0 18px}
+.hero-txt .lieu b{color:var(--violet)}
+.hero h1{font-family:var(--ff-d);font-weight:800;font-size:clamp(3.2rem,8.6vw,7rem);line-height:.95;letter-spacing:-.015em}
+.hero h1 .script{display:block;font-family:var(--ff-s);font-weight:400;font-size:.82em;color:var(--violet);
+  margin:-.12em 0 0 .35em;transform:rotate(-3deg)}
+.hero .pitch{max-width:46ch;color:var(--gris);font-size:1.02rem;margin:26px 0 34px}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.55em;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  padding:16px 26px;border:1.5px solid var(--encre);background:var(--encre);color:var(--porcelaine);
+  transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.btn:hover{background:var(--violet);border-color:var(--violet)}
+.btn.ghost{background:transparent;color:var(--encre)}
+.btn.ghost:hover{background:var(--encre);color:var(--porcelaine)}
+.hero-img{position:relative}
+.arch{border-radius:999px 999px 0 0;overflow:hidden;border:1.5px solid var(--encre);
+  box-shadow:12px 12px 0 var(--lilas)}
+.arch img{width:100%;height:100%;object-fit:cover}
+.hero-img .arch{aspect-ratio:4/4.6}
+.hero-img .legende{display:flex;justify-content:space-between;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gris);margin-top:14px;font-weight:700}
+.hero-scroll{position:absolute;bottom:26px;left:var(--gut);font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gris)}
+@media(max-width:880px){.hero{grid-template-columns:1fr;padding-top:104px}.hero-img{order:-1}.hero-img .arch{aspect-ratio:4/3.4;max-height:46svh}
+  .hero-img .arch{border-radius:480px 480px 0 0}.hero-scroll{display:none}}
+
+/* titres de section */
+.sec{position:relative;z-index:1;padding:clamp(70px,10vw,130px) 0}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(34px,5vw,60px)}
+.sec-head .num{font-family:var(--ff-s);font-size:1.6rem;color:var(--violet)}
+.sec-head h2{font-family:var(--ff-d);font-weight:800;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.01em}
+.sec-head .fil{flex:1;height:1.5px;background:var(--line);align-self:center}
+
+/* salon */
+.salon-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:center}
+.salon-grid .arch{aspect-ratio:4/4.4;box-shadow:-12px 12px 0 var(--chrome);max-width:420px}
+.salon-grid .arch img{filter:sepia(.25) contrast(1.02)}
+.salon-txt h3{font-family:var(--ff-d);font-weight:700;font-size:clamp(1.4rem,3vw,2rem);line-height:1.25;margin-bottom:18px}
+.salon-txt p{color:var(--gris);max-width:58ch}
+.salon-txt .quote{font-family:var(--ff-s);font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--violet);line-height:1.3;margin:28px 0;transform:rotate(-1.5deg)}
+.atouts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--line);border:1.5px solid var(--line);margin-top:34px}
+.atouts div{background:var(--porcelaine);padding:18px 16px}
+.atouts b{display:block;font-family:var(--ff-d);font-weight:700;font-size:1rem;margin-bottom:4px}
+.atouts span{font-size:.85rem;color:var(--gris)}
+@media(max-width:880px){.salon-grid{grid-template-columns:1fr}.salon-grid .arch{margin:0 auto}.atouts{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.atouts{grid-template-columns:1fr}}
+
+/* tarifs : le comptoir */
+.tarifs{background:var(--encre);color:var(--porcelaine)}
+.tarifs .sec-head h2{color:var(--porcelaine)}
+.tarifs .sec-head .fil{background:var(--line-i)}
+.tarifs .note{font-size:.86rem;color:var(--chrome);max-width:64ch;margin:-20px 0 44px}
+.tarifs .note b{color:var(--lilas)}
+.board{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(30px,5vw,80px)}
+.tgroup+.tgroup{margin-top:38px}
+.tgroup h3{font-family:var(--ff-s);font-weight:400;font-size:1.9rem;color:var(--lilas);margin-bottom:14px}
+.trow{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dashed rgba(246,246,243,.14)}
+.trow .l{font-weight:500}
+.trow .l small{display:block;color:var(--chrome);font-size:.8rem;font-weight:400}
+.trow .dots{flex:1;border-bottom:1.5px dotted rgba(246,246,243,.3);transform:translateY(-4px)}
+.trow .p{font-family:var(--ff-d);font-weight:700;font-size:1.12rem;color:#fff;white-space:nowrap}
+.trow .p sup{font-size:.62em;color:var(--lilas)}
+.board-aside{display:flex;flex-direction:column;gap:22px}
+.davines{border:1.5px solid var(--line-i);padding:26px}
+.davines h4{font-family:var(--ff-d);font-weight:700;font-size:1.08rem;margin:0 0 8px;color:var(--lilas)}
+.davines p{font-size:.9rem;color:var(--chrome);margin:0}
+.board-aside .arch{border-color:var(--line-i);box-shadow:10px 10px 0 var(--violet-d);aspect-ratio:4/4.2}
+@media(max-width:880px){.board{grid-template-columns:1fr}.board-aside{flex-direction:row;flex-wrap:wrap}.board-aside>*{flex:1 1 260px}}
+
+/* galerie */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(14px,2vw,26px);align-items:end}
+.gal figure{margin:0;position:relative}
+.gal .arch{box-shadow:8px 8px 0 var(--porcelaine-2)}
+.gal img{transition:transform .6s var(--ease)}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gris);margin-top:12px}
+.gal figcaption .fs{font-family:var(--ff-s);font-size:1.25rem;letter-spacing:0;text-transform:none;font-weight:400;color:var(--violet);display:block;margin-top:-2px}
+.g1{grid-column:span 4}.g1 .arch{aspect-ratio:3/4.4}
+.g2{grid-column:span 4}.g2 .arch{aspect-ratio:3/3.6}
+.g3{grid-column:span 4}.g3 .arch{aspect-ratio:3/4.1}
+.g4{grid-column:3/span 8;margin-top:8px}.g4 .arch{aspect-ratio:16/8.5;border-radius:0;box-shadow:-8px 8px 0 var(--lilas)}
+@media(max-width:880px){.g1,.g2,.g3{grid-column:span 6}.g4{grid-column:1/-1}}
+@media(max-width:560px){.g1,.g2,.g3{grid-column:1/-1}.g1 .arch,.g2 .arch,.g3 .arch{aspect-ratio:4/4.4}}
+
+/* infos */
+.infos-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.hours{border:1.5px solid var(--encre);box-shadow:10px 10px 0 var(--porcelaine-2)}
+.hours .hrow{display:flex;justify-content:space-between;gap:14px;padding:13px 20px;border-bottom:1px solid var(--line);font-size:.95rem}
+.hours .hrow:last-child{border-bottom:0}
+.hours .hrow b{font-weight:700}
+.hours .hrow .h{font-family:var(--ff-d);font-weight:700}
+.hours .hrow.off .h{color:var(--gris);font-style:italic;font-weight:500}
+.hours .hrow.late{background:var(--encre);color:var(--porcelaine)}
+.hours .hrow.late .h{color:var(--lilas)}
+.coords{margin-top:26px;display:grid;gap:8px;font-size:1rem}
+.coords a{font-weight:700;border-bottom:1.5px solid var(--lilas);transition:border-color .2s}
+.coords a:hover{border-color:var(--violet)}
+.map{border:1.5px solid var(--encre);box-shadow:-10px 10px 0 var(--lilas);height:100%;min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(1) contrast(1.04)}
+@media(max-width:880px){.infos-grid{grid-template-columns:1fr}.map{min-height:300px}}
+
+/* bandeau rdv */
+.rdv{background:var(--violet);color:#fff;text-align:center;padding:clamp(60px,9vw,110px) var(--gut)}
+.rdv .fs{font-family:var(--ff-s);font-size:clamp(1.6rem,4vw,2.4rem);color:var(--lilas);display:block;margin-bottom:6px}
+.rdv h2{font-family:var(--ff-d);font-weight:800;font-size:clamp(2rem,6vw,4rem);letter-spacing:-.01em;margin-bottom:14px}
+.rdv p{color:rgba(255,255,255,.82);max-width:50ch;margin:0 auto 30px}
+.rdv .btn{background:#fff;border-color:#fff;color:var(--encre);font-size:.95rem}
+.rdv .btn:hover{background:var(--encre);border-color:var(--encre);color:#fff}
+
+/* footer */
+footer{background:var(--encre);color:var(--chrome);padding:48px 0;font-size:.88rem}
+footer .frow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .fb{font-family:var(--ff-d);font-weight:800;color:var(--porcelaine);font-size:1.05rem}
+footer .fb .sc-w{font-family:var(--ff-s);font-weight:400;color:var(--lilas);font-size:1.2em}
+footer a:hover{color:var(--porcelaine)}
+
+/* reveals */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .55s var(--ease),transform .55s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.gal img{transition:none}}
+</style>
+</head>
+<body>
+<div class="rules" aria-hidden="true"></div>
+<div id="pre" aria-hidden="true"><div class="sign"><span class="a">Comptoir</span><span class="b">Coiffure</span></div></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Comptoir<span class="sc-w">Coiffure</span></a>
+  <nav aria-label="Navigation principale">
+    <ul class="nav-links">
+      <li><a href="#salon">Le salon</a></li>
+      <li><a href="#tarifs">Tarifs</a></li>
+      <li><a href="#galerie">Au fauteuil</a></li>
+      <li><a href="#infos">Infos</a></li>
+    </ul>
+  </nav>
+  <a class="tel" href="tel:+33142773107">01 42 77 31 07</a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<div class="mm" id="mm">
+  <a href="#salon">Le salon</a>
+  <a href="#tarifs">Tarifs</a>
+  <a href="#galerie">Au fauteuil</a>
+  <a href="#infos">Infos</a>
+  <a href="tel:+33142773107">01 42 77 31 07</a>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-txt">
+      <p class="lieu rv">Salon indépendant · <b>26 rue Notre-Dame-de-Nazareth, Paris 3ᵉ</b></p>
+      <h1 class="rv d1">Comptoir<span class="script">Coiffure</span></h1>
+      <p class="pitch rv d2">Un salon de quartier comme on n'en fait plus : on vous écoute d'abord, on coupe ensuite.
+      Coupes, colorations sans ammoniaque et balayages, au comptoir d'une équipe qui prend son temps.</p>
+      <div class="hero-cta rv d3">
+        <a class="btn" href="tel:+33142773107">Prendre rendez-vous</a>
+        <a class="btn ghost" href="#tarifs">Voir les tarifs</a>
+      </div>
+    </div>
+    <div class="hero-img rv d2">
+      <div class="arch"><img src="assets/hero.jpg" alt="Devanture du salon Comptoir Coiffure, enseigne peinte en lettres script, rue Notre-Dame-de-Nazareth" width="1454" height="1600" fetchpriority="high" /></div>
+      <div class="legende"><span>Paris 3ᵉ</span><span>Depuis le quartier du Temple</span></div>
+    </div>
+    <span class="hero-scroll" aria-hidden="true">Défiler ↓</span>
+  </section>
+
+  <section class="sec" id="salon">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="num" aria-hidden="true">le</span><h2>Salon</h2><span class="fil" aria-hidden="true"></span></div>
+      <div class="salon-grid">
+        <div class="arch rv"><img src="assets/archive.jpg" alt="Photo d'archive de la devanture de Comptoir Coiffure" loading="lazy" width="413" height="409" /></div>
+        <div class="salon-txt">
+          <h3 class="rv">Une enseigne peinte à la main, une équipe qui vous connaît par votre prénom.</h3>
+          <p class="rv d1">Ici, pas de chaîne ni de formule expédiée. Jean-Louis et Tania reçoivent dans un salon
+          à taille humaine, entre Temple et République. Le diagnostic se fait en discutant, le shampoing
+          s'accompagne d'un massage du cuir chevelu, et la coupe se construit pour votre cheveu — pas pour la photo d'un catalogue.</p>
+          <p class="quote rv d2">« On prend le temps, c'est tout le métier. »</p>
+          <div class="atouts rv d2">
+            <div><b>Davines</b><span>Soins et colorations italiens, sans ammoniaque ni parabène</span></div>
+            <div><b>Balayages naturels</b><span>Éclaircissements doux, mèches fondues, blonds froids ou cuivrés</span></div>
+            <div><b>Hommes bienvenus</b><span>Coupe ciseaux ou tondeuse, barbe, camouflage discret</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec tarifs" id="tarifs">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="num" aria-hidden="true">au</span><h2>Comptoir — les tarifs</h2><span class="fil" aria-hidden="true"></span></div>
+      <p class="note rv">Les prix affichés en vitrine, sans surprise. <b>Shampoing, massage du cuir chevelu et conseil compris.</b></p>
+      <div class="board">
+        <div>
+          <div class="tgroup rv">
+            <h3>Femme</h3>
+            <div class="trow"><span class="l">Shampoing · coupe · séchage</span><span class="dots" aria-hidden="true"></span><span class="p">45<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Shampoing · coupe · séchage <small>cheveux longs</small></span><span class="dots" aria-hidden="true"></span><span class="p">50<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Brushing <small>courts 22 € · mi-longs 26 €</small></span><span class="dots" aria-hidden="true"></span><span class="p">22–30<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Coloration <small>courts 30 € · mi-longs 45 €</small></span><span class="dots" aria-hidden="true"></span><span class="p">30–55<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Mèches ou balayage</span><span class="dots" aria-hidden="true"></span><span class="p">60<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Décoloration <small>courts 40 €</small></span><span class="dots" aria-hidden="true"></span><span class="p">40–60<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Relax &amp; défrisage <small>courts 35 €</small></span><span class="dots" aria-hidden="true"></span><span class="p">35–60<sup>€</sup></span></div>
+          </div>
+          <div class="tgroup rv">
+            <h3>Homme</h3>
+            <div class="trow"><span class="l">Shampoing · coupe · séchage</span><span class="dots" aria-hidden="true"></span><span class="p">25<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Coloration</span><span class="dots" aria-hidden="true"></span><span class="p">30<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Décoloration</span><span class="dots" aria-hidden="true"></span><span class="p">40<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Balayage</span><span class="dots" aria-hidden="true"></span><span class="p">45<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Relax &amp; défrisage</span><span class="dots" aria-hidden="true"></span><span class="p">35<sup>€</sup></span></div>
+          </div>
+          <div class="tgroup rv">
+            <h3>Enfant</h3>
+            <div class="trow"><span class="l">Coupe <small>moins de 12 ans</small></span><span class="dots" aria-hidden="true"></span><span class="p">20<sup>€</sup></span></div>
+            <div class="trow"><span class="l">Coupe <small>moins de 6 ans</small></span><span class="dots" aria-hidden="true"></span><span class="p">15<sup>€</sup></span></div>
+          </div>
+        </div>
+        <div class="board-aside">
+          <div class="arch rv"><img src="assets/atelier.jpg" alt="Coupe homme au fauteuil, vue depuis la vitrine du salon" loading="lazy" width="858" height="858" /></div>
+          <div class="davines rv d1">
+            <h4>Produits Davines</h4>
+            <p>Maison italienne engagée : formules sans ammoniaque ni parabène, pigments naturels,
+            flacons rechargeables. La couleur respecte la fibre — et le cuir chevelu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="galerie">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="num" aria-hidden="true">au</span><h2>Fauteuil</h2><span class="fil" aria-hidden="true"></span></div>
+      <div class="gal">
+        <figure class="g1 rv"><div class="arch"><img src="assets/cuivre.jpg" alt="Coloration cuivrée sur cheveux longs réalisée au salon" loading="lazy" width="480" height="848" /></div><figcaption>Coloration<span class="fs">cuivre profond</span></figcaption></figure>
+        <figure class="g2 rv d1"><div class="arch"><img src="assets/blond.jpg" alt="Carré blond polaire, vues de profil et de dos" loading="lazy" width="800" height="800" /></div><figcaption>Carré court<span class="fs">blond polaire</span></figcaption></figure>
+        <figure class="g3 rv d2"><div class="arch"><img src="assets/lisse.jpg" alt="Lissage brillant sur cheveux noirs très longs" loading="lazy" width="1280" height="720" /></div><figcaption>Soin lissant<span class="fs">noir miroir</span></figcaption></figure>
+        <figure class="g4 rv"><div class="arch"><img src="assets/hero.jpg" alt="La devanture du salon sous le tilleul, tables en terrasse" loading="lazy" width="1454" height="1600" /></div><figcaption>La boutique<span class="fs">sous le tilleul</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="infos" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head rv"><span class="num" aria-hidden="true">les</span><h2>Infos pratiques</h2><span class="fil" aria-hidden="true"></span></div>
+      <div class="infos-grid">
+        <div>
+          <div class="hours rv">
+            <div class="hrow off"><b>Lundi</b><span class="h">Fermé</span></div>
+            <div class="hrow"><b>Mardi</b><span class="h">11h — 20h</span></div>
+            <div class="hrow"><b>Mercredi</b><span class="h">11h — 20h</span></div>
+            <div class="hrow late"><b>Jeudi · nocturne</b><span class="h">11h — 21h</span></div>
+            <div class="hrow"><b>Vendredi</b><span class="h">11h — 20h</span></div>
+            <div class="hrow"><b>Samedi</b><span class="h">11h — 20h</span></div>
+            <div class="hrow off"><b>Dimanche</b><span class="h">Fermé</span></div>
+          </div>
+          <div class="coords rv d1">
+            <span>26 rue Notre-Dame-de-Nazareth, 75003 Paris</span>
+            <span>Métro Temple, République ou Strasbourg-Saint-Denis</span>
+            <a href="tel:+33142773107">01 42 77 31 07</a>
+          </div>
+        </div>
+        <div class="map rv d1">
+          <iframe title="Plan d'accès — Comptoir Coiffure, 26 rue Notre-Dame-de-Nazareth, Paris 3ᵉ" src="https://www.google.com/maps?q=26+Rue+Notre-Dame-de-Nazareth,+75003+Paris&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rdv">
+    <span class="fs rv" aria-hidden="true">on vous attend</span>
+    <h2 class="rv d1">Un coup de fil suffit.</h2>
+    <p class="rv d2">Pas de plateforme, pas de compte à créer : appelez, on trouve un créneau, et le fauteuil est à vous.</p>
+    <a class="btn rv d3" href="tel:+33142773107">01 42 77 31 07</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap frow">
+    <span class="fb">Comptoir<span class="sc-w">Coiffure</span></span>
+    <span>26 rue Notre-Dame-de-Nazareth, Paris 3ᵉ · <a href="tel:+33142773107">01 42 77 31 07</a></span>
+    <span>Mar–Sam 11h–20h · Nocturne jeudi 21h</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var pre = document.getElementById('pre');
+  window.addEventListener('load', function(){ setTimeout(function(){ pre.classList.add('done'); }, 850); });
+  setTimeout(function(){ pre.classList.add('done'); }, 2600);
+
+  var nav = document.getElementById('nav');
+  var onScroll = function(){ nav.classList.toggle('sc', window.scrollY > 30); };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  var burger = document.getElementById('burger'), mm = document.getElementById('mm');
+  burger.addEventListener('click', function(){
+    var open = mm.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  });
+  mm.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){
+    mm.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded','false');
+  }); });
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {rootMargin:'0px 0px -8% 0px', threshold:.08});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var heroImg = document.querySelector('.hero-img .arch img');
+  if(!reduce && heroImg){
+    window.addEventListener('scroll', function(){
+      var y = Math.min(window.scrollY, 600);
+      heroImg.style.transform = 'translateY(' + (y * 0.06) + 'px) scale(1.04)';
+    }, {passive:true});
+  }
+})();
+</script>
+</body>
+</html>
